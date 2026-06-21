@@ -1,0 +1,27 @@
+{
+  "name": "np-contractor-check",
+  "version": "1.0.0",
+  "description": "Бесплатный инструмент для владельца бизнеса: авто-проверка технических сигналов сайта (один запрос) + чек-лист доверия. Поймите, честно ли работает SEO-подрядчик, и какие вопросы ему задать. Считается вживую.",
+  "keywords": [
+    "nepolyakov",
+    "marketing",
+    "seo",
+    "tools",
+    "contractor",
+    "check"
+  ],
+  "homepage": "https://nepolyakov.ru/tools/contractor-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s45k3/np-contractor-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/s45k3/np-contractor-check/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Nikolai Polyakov",
+    "url": "https://nepolyakov.ru"
+  },
+  "private": false
+}
